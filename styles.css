@@ -1,0 +1,26 @@
+/* Make the inline reply “textbox” obviously clickable */
+.text-token-text-tertiary.mx-2.mb-1.flex.items-start.gap-1\.5.text-sm.font-normal.mt-1.justify-end {
+  cursor: pointer !important;
+}
+
+/* Floating Back pill (shown only when we have a previous scroll position) */
+.cgpt-jump-back {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 9999;
+  border: 1px solid rgba(0,0,0,.12);
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 13px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  cursor: pointer;
+  display: none;
+}
+
+.cgpt-jump-back[data-show="1"] { display: inline-flex; }
+
+/* Smooth jumps feel nicer */
+html { scroll-behavior: smooth; }
